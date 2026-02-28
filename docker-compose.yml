@@ -41,7 +41,7 @@ services:
     container_name: chat-meilisearch
     ports:
       - "7700:7700"
-    image: getmeili/meilisearch:v1.12.3
+    image: getmeili/meilisearch:v1.35.1
     restart: always
     user: "${UID}:${GID}"
     environment:
